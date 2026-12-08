@@ -1,0 +1,20 @@
+{
+  "name": "Ludo Velora — Made by Kush Radadiya",
+  "short_name": "Ludo Velora",
+  "description": "Advanced tabletop Ludo with custom 3D dice, 2v2 Team Up, Quick Rush, and Cutthroat modes.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#071923",
+  "theme_color": "#071923",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
